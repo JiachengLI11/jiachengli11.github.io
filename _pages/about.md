@@ -1,4 +1,4 @@
-<img width="1296" height="231" alt="image" src="https://github.com/user-attachments/assets/9555bec0-f6c0-425a-b216-955df5d2e399" />---
+---
 permalink: /
 title: ""
 excerpt: ""
