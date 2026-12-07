@@ -80,7 +80,7 @@ Kong University of Science and Technology</a>, Hong Kong. (Host: <a href="https:
 <!--3. Zhengqi Deng, Wenjun Luo, **Jiacheng Li**, Zhiyuan Zhang, Bingyang Cheng, Jason J. R. Liu, &quot;Feasible-Space-Aware Control Barrier Functions for Safety-Critical Autonomous Systems,&quot; 2026. -->
 <!--2. Wenjie Zhou, **Jiacheng Li**, Jason J. R. Liu, and James Lam, &quot;Collision Avoidance for Close UAV Formation: A Water-Wave Potential Field Approach,&quot; 2024.  -->
 <!--1. Jason J. R. Liu, **Jiacheng Li**, Chenjun Liu, Peng Cheng, Ka-Wai Kwok, and James Lam, &quot;Distributed Frame-Based Containment Control for Positive Networked Fractional-Order Systems: A Linear Programming Approach,&quot; 2023. -->
-</p>
+
  
  
 
