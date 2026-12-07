@@ -66,6 +66,10 @@ Kong University of Science and Technology</a>, Hong Kong. (Host: <a href="https:
 # 📝 Publications 
 
 **Finished/Submitted Papers**
+3. **Jiacheng Li**, Masaki Ogura, Jason J. R. Liu, Masako Kishida, and Yang Shi, &quot;Farthest-Agent Targeting for Swarm Guidance: Design and Convergence Analysis,&quot; 2026. 
+2. **Jiacheng Li**,  Jason J. R. Liu, James Lam, Yang Shi, Peng Shi, and Levente Kovacs, &quot;Cyber-Security of Networked Control Systems: Recent Advances and Future Trends,&quot; 2025.  
+1. **Jiacheng Li**,  Jason J. R. Liu, Masako Kishida, Simone Baldi, Hak-Keung Lam, and Peng Shi, &quot;Reputation-Based Distributed Interval Observer under Byzantine Attacks,&quot; 2025. 
+<p>
 13. **Jiacheng Li**, Masaki Ogura, Jason J. R. Liu, Masako Kishida, and Yang Shi, &quot;Farthest-Agent Targeting for Swarm Guidance: Design and Convergence Analysis,&quot; 2026. 
 12. **Jiacheng Li**,  Jason J. R. Liu, Themistoklis Charalambous, Yang Shi, and Peng Shi, &quot;Distributed Event-Triggered Interval Estimation Against Malicious Nodes via Reputation,&quot; 2026. 
 11. **Jiacheng Li**,  Jason J. R. Liu, James Lam, Yang Shi, Peng Shi, and Levente Kovacs, &quot;Cyber-Security of Networked Control Systems: Recent Advances and Future Trends,&quot; 2025.  
@@ -79,6 +83,7 @@ Kong University of Science and Technology</a>, Hong Kong. (Host: <a href="https:
 3. Zhengqi Deng, Wenjun Luo, **Jiacheng Li**, Zhiyuan Zhang, Bingyang Cheng, Jason J. R. Liu, &quot;Feasible-Space-Aware Control Barrier Functions for Safety-Critical Autonomous Systems,&quot; 2026. 
 2. Wenjie Zhou, **Jiacheng Li**, Jason J. R. Liu, and James Lam, &quot;Collision Avoidance for Close UAV Formation: A Water-Wave Potential Field Approach,&quot; 2024.  
 1. Jason J. R. Liu, **Jiacheng Li**, Chenjun Liu, Peng Cheng, Ka-Wai Kwok, and James Lam, &quot;Distributed Frame-Based Containment Control for Positive Networked Fractional-Order Systems: A Linear Programming Approach,&quot; 2023. 
+</p>
  
  
 
