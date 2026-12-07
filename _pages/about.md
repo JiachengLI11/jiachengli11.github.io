@@ -66,8 +66,8 @@ Kong University of Science and Technology</a>, Hong Kong. (Host: <a href="https:
 # 📝 Publications 
 
 **Finished/Submitted Papers**
-3. **Jiacheng Li**, Masaki Ogura, Jason J. R. Liu, Masako Kishida, and Yang Shi, &quot;Farthest-Agent Targeting for Swarm Guidance: Design and Convergence Analysis,&quot; 2026. 
-2. **Jiacheng Li**,  Jason J. R. Liu, James Lam, Yang Shi, Peng Shi, and Levente Kovacs, &quot;Cyber-Security of Networked Control Systems: Recent Advances and Future Trends,&quot; 2025.  
+3. **Jiacheng Li**,  Jason J. R. Liu, James Lam, Yang Shi, Peng Shi, and Levente Kovacs, &quot;Cyber-Security of Networked Control Systems: Recent Advances and Future Trends,&quot; 2025.  
+2. **Jiacheng Li**, Masaki Ogura, Jason J. R. Liu, Masako Kishida, and Yang Shi, &quot;Farthest-Agent Targeting for Swarm Guidance: Design and Convergence Analysis,&quot; 2026. 
 1. **Jiacheng Li**,  Jason J. R. Liu, Masako Kishida, Simone Baldi, Hak-Keung Lam, and Peng Shi, &quot;Reputation-Based Distributed Interval Observer under Byzantine Attacks,&quot; 2025. 
 <p>
 13. **Jiacheng Li**, Masaki Ogura, Jason J. R. Liu, Masako Kishida, and Yang Shi, &quot;Farthest-Agent Targeting for Swarm Guidance: Design and Convergence Analysis,&quot; 2026. 
